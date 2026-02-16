@@ -1,0 +1,425 @@
+# ==================== PYTHON ====================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+
+# ==================== MACHINE LEARNING ====================
+
+# Model files
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.pb
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+
+# TensorFlow
+*.tfevents.*
+checkpoint
+model.ckpt.*
+
+# PyTorch
+*.pth.tar
+
+# Keras
+*.keras
+
+# Saved models directory
+models/
+saved_models/
+checkpoints/
+weights/
+
+# Training logs
+logs/
+tensorboard_logs/
+training_logs/
+runs/
+
+# Evaluation results
+evaluation_results/
+eval_results/
+results/
+metrics/
+
+# Hyperparameter tuning
+hyperparam_tuning/
+tune_results/
+ray_results/
+
+# Dataset cache
+.cache/
+cached_data/
+preprocessed/
+
+
+# ==================== STREAMLIT ====================
+
+# Streamlit cache
+.streamlit/
+*.streamlit/
+
+# Streamlit secrets
+secrets.toml
+
+
+# ==================== LLAMA INDEX / RAG ====================
+
+# Vector store indexes
+storage/
+index/
+vector_store/
+*.index
+*.faiss
+
+# LlamaIndex cache
+.llamaindex/
+llamaindex_cache/
+
+# Embeddings cache
+embeddings_cache/
+.embeddings/
+
+# Document store
+docs_store/
+document_cache/
+
+
+# ==================== DATA ====================
+
+# Large datasets (uncomment if you want to track data)
+# data/
+# recipes/
+# *.csv
+# *.json
+# *.jsonl
+# *.parquet
+
+# Specific large files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Database files
+*.db
+*.sqlite
+*.sql
+
+
+# ==================== API KEYS & SECRETS ====================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+New Folder/
+data/
+# API keys
+*api_key*
+*apikey*
+*API_KEY*
+credentials.json
+service-account*.json
+google-credentials.json
+
+# Config files with secrets
+config.ini
+secrets.yaml
+secrets.yml
+
+
+# ==================== IDEs & EDITORS ====================
+
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# JetBrains
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+
+# ==================== OPERATING SYSTEM ====================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+
+# ==================== TEMPORARY FILES ====================
+
+# General temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Backup files
+*.backup
+*.old
+
+# Temporary directories
+tmp/
+temp/
+temp_files/
+
+
+# ==================== PROJECT SPECIFIC ====================
+
+# Evaluation outputs
+evaluation/results/
+evaluation/outputs/
+eval_metrics/
+
+# Generated reports
+reports/
+*.pdf
+*.docx
+
+# Screenshots
+screenshots/
+images/debug/
+
+# Test data
+test_data/
+sample_data/
+
+# Deployment
+deployment/
+deploy/
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Logs
+*.log
+logs/
+app.log
+error.log
+debug.log
+
+# Miscellaneous
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+
+
+# ==================== ALLOW SPECIFIC FILES ====================
+
+# Force include README and requirements
+!README.md
+!requirements.txt
+!.gitignore
+!LICENSE
+
+# Force include sample configs (without secrets)
+!config.sample.yaml
+!.env.example
